@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.example.c8.app-mergeDebugResources-34:/values-v33/values-v33.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\USER\\.gradle\\caches\\9.3.1\\transforms\\61d67b5518866a7eb67284e3ebda1cbf\\workspace\\transformed\\material-1.14.0\\res\\values-v33\\values-v33.xml",
+                    "from": {
+                        "startLines": "2,3,4,5",
+                        "startColumns": "4,4,4,4",
+                        "startOffsets": "55,159,263,366",
+                        "endColumns": "103,103,102,103",
+                        "endOffsets": "154,258,361,465"
+                    }
+                }
+            ]
+        }
+    ]
+}

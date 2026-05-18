@@ -1,0 +1,16 @@
+com.example.c6_2
+color black
+color white
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+id main
+layout activity_main
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+string main_desc
+string password_txt
+style Base_Theme_C6_2
+style Theme_C6_2
+xml backup_rules
+xml data_extraction_rules
